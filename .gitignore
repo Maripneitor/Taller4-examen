@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+.config/
+*.txt
+README.md
+README.txt
+clean_comments.py
+docker-compose.yml
+node_modules/
+.DS_Store
